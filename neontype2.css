@@ -1,0 +1,104 @@
+body{
+    background: linear-gradient(to right, rgb(102, 3, 8), rgb(179, 27, 75));
+    color: azure;
+    font-size: 18px;
+}
+.menus{
+    width: 100%;
+}
+.menu{
+    background-color: rgb(219, 13, 61);
+    color: azure;
+    list-style: none;
+    display: flex;
+    font-size: large;
+    width: 100%;
+    padding-top: 1%;
+    padding-bottom: 1%;
+    padding-left: 1%;
+    margin-top: 0%;
+    align-items: baseline;
+}
+img{
+    border-radius: 50%;
+    width: 40px;
+    margin: 0%;
+}
+section{
+    color: white;
+    padding: 20px;
+}
+a {
+    cursor: pointer;
+    text-decoration: none;
+}
+.gameTitle{
+    text-align: center;
+    font-size: 50px;
+    font-weight: bolder;
+}
+.intro{
+    
+    font-size: 20px;
+}
+.playButton{
+    padding: 1% 2% 1% 2%;
+    background-color: brown;
+    border: none;
+    border-radius: 50%;
+    position: relative;
+    display: block;
+    margin: 30px auto;
+    color: wheat;
+    font-size: larger;
+    cursor: pointer;
+}
+.playButton:hover{
+    text-decoration: underline;
+}
+#gameSection{
+    display: none;
+}
+.title{
+    text-align: center;
+    font-size: 40px;
+    font-weight: bolder;
+}
+#message,
+input{
+    border-style: inset;
+    border-width: 5px;
+    border-color: rgb(227, 7, 7);
+    border-radius: 10px;
+    height: 60px;
+    background-color: rgb(227, 7, 7)
+}
+#message{
+    margin-bottom: 10px;
+}
+input{
+    width: 99.5%;
+    background-color: white;
+}
+.statusPannel{
+    text-align: center;
+    
+}
+#speed,
+#time{
+    margin-right: 10px;
+}
+#startButton,
+#resetButton{
+    padding: 1% 2% 1% 2%;
+    background-color: brown;
+    text-align: center;
+}
+@media (max-width: 600px) {
+    .gameTitle, .title{
+        font-size: 32px;
+    }
+    .intro{
+        font-size: 16px;
+    }
+}

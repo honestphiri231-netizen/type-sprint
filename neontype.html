@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>type Sprint</title>
+    <link rel="stylesheet" href="neontype2.css">
+</head>
+<body>
+    <nav class="menus">
+        <ul class="menu">
+            <li class="profile">
+                <img src="download.jpg" alt="profile pic">
+                <a class="userName">@username</a>
+            </li>
+            <li class="menuStuff">
+                <a onclick="homepage()">Home</a>
+            </li>
+        </ul>
+    </nav>
+    <section id="homePage">
+        <h1 class="gameTitle">TYPE SPRINT</h1>
+        <div class="intro">
+            <strong>Type Sprint</strong> is a fast paced typing challenge that tests your speed, accuracy, and focus.
+            Each round presents a random sentence, and your goal is to type it exactly as shown in the shortest time possible.
+            The game tracks your perfomance and shows your typing speed in words per minute, helping you improve with every attempt.
+            Simple, clean, and addictive it's just you, the keyboard, and the clock.
+        </div>
+        <button class="playButton" onclick="playGame()">play Now &#10132;</button>
+    </section>
+
+    <section id="gameSection">
+    <h1 class="title">TYPE SPRINT</h1>
+    <div>
+        <div id="message"></div>
+        <input type="text" id="typing-input" placeholder="start typing here">
+        <div class="statusPannel">
+            <span>Time:</span><span id="time">00.00</span> 
+            <span>WPM:</span ><span id="speed">0</span>
+            <span>Acc:</span><span id="accuracy">0</span><span>%</span>
+        </div>
+    </div>
+    <div class="buttons">
+        <button id="startButton" onclick="gameLogic()">START</button>
+        <button id="resetButton" onclick="resetGame()">RESET</button>
+    </div>
+
+    </section>
+    <section class="aboutSection">
+    </section>
+
+    <script src="neontype.js" >
+        
+    </script>
+</body>
+</html>
